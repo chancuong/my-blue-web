@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Sản Phẩm</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto;
+            padding: 0 1rem;
+        }
+
+        .product-box {
+            background: #fff;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .product-thumb {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: #fff;
+            height: 240px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            color: #e74c3c;
+            font-weight: bold;
+            margin: 0.75rem 0;
+        }
+
+        .desc {
+            color: #555;
+            margin-bottom: 1.25rem;
+        }
+
+        .actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.65rem 1.25rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-buy {
+            background-color: #27ae60;
+            color: #fff;
+        }
+
+        .btn-back {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+        }
+
+        #status {
+            margin-top: 1rem;
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #1a252f;
+            color: #aaa;
+            text-align: center;
+            padding: 1.25rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MyWebsite</div>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="product.html">Sản phẩm</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="product-box">
+            <div class="product-thumb">Ảnh Sản Phẩm</div>
+            <div>
+                <h1>Sản Phẩm Mẫu</h1>
+                <div class="price">1.200.000đ</div>
+                <p class="desc">
+                    Mô tả ngắn gọn về sản phẩm: thiết kế gọn nhẹ, dễ sử dụng, phù hợp nhu cầu cơ bản.
+                </p>
+                <div class="actions">
+                    <button class="btn btn-buy" onclick="orderNow()">Liên hệ đặt mua</button>
+                    <a class="btn btn-back" href="index.html">← Về trang chủ</a>
+                </div>
+                <p id="status"></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyWebsite</p>
+    </footer>
+
+    <script>
+        function orderNow() {
+            document.getElementById('status').textContent =
+                'Đã ghi nhận quan tâm. Bạn có thể gắn link Zalo/SĐT của mình vào nút này.';
+        }
+    </script>
+</body>
+</html>
